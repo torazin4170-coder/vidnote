@@ -77,8 +77,8 @@ export function CategoryManageDialog({
   return (
     <>
       <Dialog open={open} onOpenChange={handleOpenChange}>
-        <DialogContent className="sm:max-w-md">
-          <DialogHeader>
+        <DialogContent className="flex max-h-[min(90dvh,40rem)] flex-col gap-4 overflow-y-auto overscroll-contain sm:max-w-md">
+          <DialogHeader className="shrink-0 pr-6">
             <DialogTitle>カテゴリー管理</DialogTitle>
             <DialogDescription>
               動画履歴を整理するためのカテゴリーを追加・変更・削除できます。
@@ -86,7 +86,7 @@ export function CategoryManageDialog({
           </DialogHeader>
 
           <div className="flex flex-col gap-4">
-            <div className="flex gap-2">
+            <div className="sticky top-0 z-10 flex gap-2 bg-background pb-1">
               <Input
                 placeholder="新しいカテゴリー名"
                 value={newName}
